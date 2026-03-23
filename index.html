@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Лендінг бакалаврської роботи спеціальності Технічна підтримка ПЗ. Розробка C++ програми для моделювання впливу випадкових збурень на температуру пари.">
+    <meta name="keywords" content="бакалаврська робота, C++, моделювання, флуктуації температури, згортка, Visual Studio">
+    
+    <meta property="og:title" content="Бакалаврський проєкт: Моделювання температури пари">
+    <meta property="og:description" content="Дослідження флуктуацій температури пари під впливом випадкових збурень.">
+    <meta property="og:type" content="website">
+    
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+
+    <title>Бакалаврська робота | Родіон</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body itemscope itemtype="http://schema.org/ScholarlyArticle">
+
+    <header class="hero" aria-label="Головний заголовок">
+        <div class="container">
+            <h1 itemprop="headline">Математичне моделювання флуктуацій температури пари</h1>
+            <h2 class="subtitle">Mathematical Modeling of Steam Temperature Fluctuations</h2>
+            <p itemprop="description" class="short-desc">Програмна реалізація імітаційної моделі мовою C++ для аналізу впливу випадкових збурень на теплові об'єкти з використанням операції згортки.</p>
+        </div>
+    </header>
+
+    <main>
+        <section id="relevance" class="container" aria-labelledby="relevance-title">
+            <h3 id="relevance-title">Актуальність теми</h3>
+            <p>Стабільність температурного режиму є критичною для теплових об'єктів. Випадкові коливання температури газів, зміни електричного навантаження та флуктуації вприску дистиляту суттєво впливають на температуру пари. Створення точних математичних моделей дозволяє прогнозувати ці відхилення та проєктувати надійні системи автоматичного регулювання (САР).</p>
+        </section>
+
+        <section id="goals" class="container bg-light" aria-labelledby="goals-title">
+            <h3 id="goals-title">Мета та основні завдання</h3>
+            <p><strong>Мета:</strong> Дослідити статистичні характеристики флуктуацій температури пари під комплексним впливом випадкових збурень.</p>
+            <ul>
+                <li>Аналіз предметної області та розробка математичної моделі на основі імпульсних перехідних функцій (згорток).</li>
+                <li>Програмна реалізація оптимізованого алгоритму мовою C++ у середовищі MS Visual Studio.</li>
+                <li>Налаштування системи контролю версій Git та підготовка публічного репозиторію за індустріальними стандартами.</li>
+                <li>Проведення імітаційного моделювання (від 10 000 ітерацій) та розрахунок математичного очікування і дисперсії.</li>
+            </ul>
+        </section>
+
+        <section id="methodology" class="container" aria-labelledby="method-title">
+            <h3 id="method-title">Методологія та Інструменти</h3>
+            <div class="grid">
+                <div class="card">
+                    <h4>Стек технологій</h4>
+                    <p>C++ (C++11/14), стандартні бібліотеки <code>&lt;random&gt;</code>, <code>&lt;array&gt;</code>. Середовище: Microsoft Visual Studio. Система контролю версій: Git (GitHub).</p>
+                </div>
+                <div class="card">
+                    <h4>Математичний апарат</h4>
+                    <p>Моделювання нормального розподілу випадкових величин, дискретна згортка сигналів, наближення аперіодичних ланок 1-го порядку.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="results" class="container bg-light" aria-labelledby="results-title">
+            <h3 id="results-title">Очікувані результати</h3>
+            <p>В результаті виконання роботи створено консольний додаток, який довів, що центровані збурення не викликають статичного відхилення (m ≈ 0), проте сумарний вплив заданих шумів призводить до значних коливань температури пари (амплітуда σ ≈ 26.5 °C). Код проєкту відповідає стандартам чистого коду та розміщений у публічному репозиторії.</p>
+            <div class="image-wrapper">
+                <img src="fluctation.png" alt="Візуалізація математичної моделі коливань температури пари" loading="lazy">
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer" aria-label="Контактна інформація">
+        <div class="container">
+            <h3>Контакти та посилання</h3>
+            <address>
+                <p itemprop="author">Студент: Іващев Родіон Олександрович</p>
+                <p>Спеціальність: Інформатика</p>
+                <p>Email: <a href="mailto:student@university.edu.ua">student@university.edu.ua</a></p>
+            </address>
+            <a href="https://github.com/relinesvn/bachelor-degree-project" class="btn" target="_blank" rel="noopener noreferrer">Переглянути репозиторій з кодом</a>
+        </div>
+    </footer>
+
+</body>
+</html>
