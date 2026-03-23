@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Bachelor's thesis landing page for Software Technical Support specialty. Development of a C++ program to model the impact of random disturbances on steam temperature.">
+    <meta name="keywords" content="bachelor's thesis, C++, modeling, temperature fluctuations, convolution, Visual Studio">
+    
+    <meta property="og:title" content="Bachelor's Project: Steam Temperature Modeling">
+    <meta property="og:description" content="Research on steam temperature fluctuations under the influence of random disturbances.">
+    <meta property="og:type" content="website">
+    
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+
+    <title>Bachelor's Thesis | Rodion</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body itemscope itemtype="http://schema.org/ScholarlyArticle">
+
+    <header class="hero" aria-label="Main Header">
+        <div class="container">
+            <h1 itemprop="headline">Mathematical Modeling of Steam Temperature Fluctuations</h1>
+            <h2 class="subtitle">Математичне моделювання флуктуацій температури пари</h2>
+            <p itemprop="description" class="short-desc">Software implementation of a simulation model in C++ to analyze the impact of random disturbances on thermal objects using the convolution operation.</p>
+        </div>
+    </header>
+
+    <main>
+        <section id="relevance" class="container" aria-labelledby="relevance-title">
+            <h3 id="relevance-title">Relevance of the Topic</h3>
+            <p>The stability of the temperature regime is critical for thermal objects. Random fluctuations in gas temperature, changes in electrical load, and variations in distillate injection significantly affect steam temperature. Creating accurate mathematical models allows forecasting these deviations and designing reliable automatic control systems (ACS).</p>
+        </section>
+
+        <section id="goals" class="container bg-light" aria-labelledby="goals-title">
+            <h3 id="goals-title">Purpose and Main Objectives</h3>
+            <p><strong>Purpose:</strong> To investigate the statistical characteristics of steam temperature fluctuations under the complex influence of random disturbances.</p>
+            <ul>
+                <li>Analysis of the subject area and development of a mathematical model based on impulse response functions (convolutions).</li>
+                <li>Software implementation of the optimized algorithm in C++ using MS Visual Studio.</li>
+                <li>Configuration of the Git version control system and preparation of a public repository according to industrial standards.</li>
+                <li>Conducting simulation modeling (over 10,000 iterations) and calculating the mathematical expectation and variance.</li>
+            </ul>
+        </section>
+
+        <section id="methodology" class="container" aria-labelledby="method-title">
+            <h3 id="method-title">Methodology and Tools</h3>
+            <div class="grid">
+                <div class="card">
+                    <h4>Technology Stack</h4>
+                    <p>C++ (C++11/14), standard libraries <code>&lt;random&gt;</code>, <code>&lt;array&gt;</code>. Environment: Microsoft Visual Studio. Version control system: Git (GitHub).</p>
+                </div>
+                <div class="card">
+                    <h4>Mathematical Apparatus</h4>
+                    <p>Modeling the normal distribution of random variables, discrete signal convolution, approximation of first-order aperiodic links.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="results" class="container bg-light" aria-labelledby="results-title">
+            <h3 id="results-title">Expected Results</h3>
+            <p>As a result of the work, a console application was created, which proved that centered disturbances do not cause a static deviation (m ≈ 0), but the combined effect of the given noises leads to significant fluctuations in steam temperature (amplitude σ ≈ 26.5 °C). The project code meets clean code standards and is hosted in a public repository.</p>
+            <div class="image-wrapper">
+                <img src="fluctation.png" alt="Visualization of the mathematical model of steam temperature fluctuations" loading="lazy">
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer" aria-label="Contact Information">
+        <div class="container">
+            <h3>Contacts and Links</h3>
+            <address>
+                <p itemprop="author">Student: Rodion</p>
+                <p>Specialty: Software Technical Support</p>
+                <p>Email: <a href="mailto:student@university.edu.ua">student@university.edu.ua</a></p>
+            </address>
+            <a href="https://github.com/ВашЛогін/BachelorProject" class="btn" target="_blank" rel="noopener noreferrer">View Code Repository</a>
+            
+            <div style="margin-top: 2rem;">
+                <a href="index.html" style="color: #bdc3c7; text-decoration: none;">🇺🇦 Укр версія (UA)</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
